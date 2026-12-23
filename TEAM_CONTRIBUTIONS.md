@@ -1,13 +1,8 @@
-# Team Contributions
+# John Adel Wahba Meshreky — K-Means
 
-## John Adel Wahba Meshreky — K-Means
+K-Means code is in [`src/pipeline.py`](src/pipeline.py):
 
-**Assigned section:** K-Means model setup, tuning, and comparison.
-
-- [`src/pipeline.py`](src/pipeline.py#L142-L166), lines 142–166: builds text, genre, and numeric feature blocks, keeping genre features available for weight tuning.
-- [`src/pipeline.py`](src/pipeline.py#L336-L345), lines 336–345: runs three-fold GridSearchCV to tune the number of clusters and genre weight, then creates the balanced feature matrix.
-- [`src/pipeline.py`](src/pipeline.py#L276-L309), lines 276–309: adds the tuned K-Means model to the model comparison and evaluates its final labels.
-
-**Topics to explain:** what K-Means does, what k means, why several k values are compared, how Silhouette helps select settings, and how genre weight affects grouping.
-
-This file maps assigned sections. Each other team member should add their section after completing it and submit a commit or pull request from their own GitHub account; this file alone does not register their GitHub contribution.
+- Lines 142–166: prepare the text, genre, and numeric features. Text and genre stay separate so their weights can be adjusted.
+- Lines 336–345: use three-fold GridSearchCV to choose k (4, 6, 8, 10, 12, or 15) and the genre weight (1.0 to 3.0).
+- Lines 287–289: create K-Means with the selected k and pass its CV score into the model comparison.
+- Lines 296–303: fit the tuned models and record their clustering metrics.
