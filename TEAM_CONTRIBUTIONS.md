@@ -15,3 +15,14 @@ Final winning model and pipeline code are in [`src/pipeline.py`](src/pipeline.py
 - **Lines 198–215:** Extract and format cluster details and summaries.
 - **Lines 319–335:** Persist and save clustering outputs and results.
 - **Lines 363–382, 385–398:** Run and orchestrate the end-to-end pipeline execution.
+
+## Ziad Mohamed Fekry — Agglomerative Clustering
+
+Agglomerative Clustering code is in [`src/pipeline.py`](src/pipeline.py):
+
+- Line 283: define the Agglomerative model and its parameter grid: number of clusters (4, 6, 8, 10, 12, 15) and linkage (ward, average, complete).
+- Lines 290–294: use three-fold GridSearchCV to choose the best parameters.
+- Lines 260–269: score each candidate with the Silhouette score, penalizing noise points.
+- Lines 296–303: fit the tuned models and record their clustering metrics.
+- Lines 218–230: calculate Silhouette, Davies-Bouldin, and Calinski-Harabasz scores.
+- Lines 305–308: select the best eligible model by Silhouette score.
