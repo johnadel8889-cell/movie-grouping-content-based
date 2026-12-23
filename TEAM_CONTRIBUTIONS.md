@@ -6,3 +6,12 @@ K-Means code is in [`src/pipeline.py`](src/pipeline.py):
 - Lines 336–345: use three-fold GridSearchCV to choose k (4, 6, 8, 10, 12, or 15) and the genre weight (1.0 to 3.0).
 - Lines 287–289: create K-Means with the selected k and pass its CV score into the model comparison.
 - Lines 296–303: fit the tuned models and record their clustering metrics.
+
+## Robert Romany Ayad Gad — Final Winning Model & Pipeline Execution
+
+Final winning model and pipeline code are in [`src/pipeline.py`](src/pipeline.py):
+
+- **Lines 347–354:** Select and configure the final winning clustering model.
+- **Lines 198–215:** Extract and format cluster details and summaries.
+- **Lines 319–335:** Persist and save clustering outputs and results.
+- **Lines 363–382, 385–398:** Run and orchestrate the end-to-end pipeline execution.
