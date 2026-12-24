@@ -26,3 +26,11 @@ Agglomerative Clustering code is in [`src/pipeline.py`](src/pipeline.py):
 - Lines 296–303: fit the tuned models and record their clustering metrics.
 - Lines 218–230: calculate Silhouette, Davies-Bouldin, and Calinski-Harabasz scores.
 - Lines 305–308: select the best eligible model by Silhouette score.
+## Serag Elden Mohamed Samir — DBSCAN & Data Cleaning
+
+My contributions to the project are in [`src/pipeline.py`](src/pipeline.py):
+
+- **Lines 26–67:** Parse movie metadata, keywords, cast, and director information from the dataset.
+- **Lines 70–139:** Clean and prepare movie data by removing duplicates, handling missing values, filtering invalid records, processing runtime and release year, and handling outliers.
+- **Line 280:** Configure DBSCAN with different `eps` values (0.6, 0.7, 0.8) and `min_samples` values (5, 10, 20).
+- **Lines 260–269:** Implement the Silhouette scoring function for clustering models, handling noise points produced by DBSCAN.
