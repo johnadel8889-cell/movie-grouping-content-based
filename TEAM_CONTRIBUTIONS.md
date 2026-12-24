@@ -26,3 +26,10 @@ Agglomerative Clustering code is in [`src/pipeline.py`](src/pipeline.py):
 - Lines 296–303: fit the tuned models and record their clustering metrics.
 - Lines 218–230: calculate Silhouette, Davies-Bouldin, and Calinski-Harabasz scores.
 - Lines 305–308: select the best eligible model by Silhouette score.
+## Abdelrahman Mamdouh Abdel Fattah — Gaussian Mixture & Feature Preparation
+
+Feature preparation and Gaussian Mixture code is in src/pipeline.py:
+
+- Lines 142-166: build the text, genre and numeric features: TF-IDF over the film overview, SVD down to 25 dimensions, genres as a multi-label block with inverse-frequency weights, and year/runtime scaled and down-weighted (×0.12).
+- Lines 233-250: GenreBlockWeight, the transformer that lets the genre weight be tuned inside the grid search.
+- Lines 281-282: define the Gaussian Mixture model and its parameter grid (n_components, covariance_type, reg_covar, n_init).
